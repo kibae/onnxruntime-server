@@ -51,7 +51,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ ubuntu-22.04, ubuntu-24.04 ]
+        os: [ ubuntu-24.04, ubuntu-26.04 ]
         build_type: [ Debug ]
 
     steps:
@@ -90,7 +90,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ ubuntu-22.04, ubuntu-24.04 ]
+        os: [ ubuntu-24.04, ubuntu-26.04 ]
         c_compiler: [ gcc, clang ]
         build_type: [ Debug ]
         include:
