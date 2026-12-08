@@ -69,6 +69,8 @@ brew install onnxruntime
 
 #### Ubuntu/Debian
 
+Linux CI builds and tests the server on Ubuntu 24.04 LTS and 26.04 LTS with both GCC and Clang.
+
 ```shell
 sudo apt install cmake pkg-config libboost-all-dev libssl-dev
 
@@ -80,7 +82,7 @@ sudo apt install libgtest-dev
 
 - Follow the instructions below to install the CUDA Toolkit and cuDNN.
     - [CUDA Toolkit Installation Guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
-    - [CUDA Download for Ubuntu](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network)
+    - [CUDA Toolkit Downloads](https://developer.nvidia.com/cuda-downloads)
 
 ```shell
 # CUDA 12
