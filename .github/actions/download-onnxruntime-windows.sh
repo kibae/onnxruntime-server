@@ -9,7 +9,7 @@ IFS=$'\t' read -r NAME URL DIGEST <<< "$META"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 ort_download "$URL" "$TMP/ort.zip" "$DIGEST"
-unzip -q "$TMP/ort.zip" -d "$TMP"
+"$ORT_JSON_PYTHON" -m zipfile -e "$TMP/ort.zip" "$TMP"
 ROOT="$TMP/${NAME%.zip}"
 test -f "$ROOT/include/onnxruntime_cxx_api.h"
 test -f "$ROOT/lib/onnxruntime.dll"
