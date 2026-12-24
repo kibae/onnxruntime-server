@@ -33,7 +33,10 @@ namespace onnxruntime_server {
 		}
 
 		~builtin_thread_pool() {
-			stop = true;
+			{
+				std::lock_guard<std::mutex> lock(queue_mutex);
+				stop = true;
+			}
 			condition.notify_all();
 
 			for (std::thread &worker : workers) {
